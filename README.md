@@ -22,8 +22,8 @@
 Name      : Anurag Mishra
 Role      : Solution Architect — IT & Security
 Location  : Hyderabad, India
-Experience: 6 Years Production Deployments
-Pursuing  : CISSP Certification
+Experience: 6+ Years Production Deployments
+
 ```
 
 > *Field notes from 6 years of breaking and fixing networks — no lab theory, production only.*
