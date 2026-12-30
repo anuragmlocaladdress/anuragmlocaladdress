@@ -26,7 +26,7 @@ Experience: 6+ Years Production Deployments
 
 ```
 
-> *Field notes from 6 years of breaking and fixing networks — no lab theory, production only.*
+> *Field notes from 6 years of breaking and fixing networks .*
 
 ---
 
